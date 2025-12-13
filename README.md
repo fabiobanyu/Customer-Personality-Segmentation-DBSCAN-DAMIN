@@ -32,6 +32,8 @@ Proyek ini melakukan perbaikan signifikan dibandingkan kode referensi awal untuk
 ## 📊 Key Results
 Dengan parameter yang dioptimalkan (`eps=0.6`, `min_samples=5`), model berhasil mengidentifikasi struktur pelanggan yang kompleks:
 
+![Visualisasi 3D Cluster](newplot.png)
+
 1.  **Cluster Mayoritas (Cluster 0):** Segmen pelanggan utama dengan perilaku standar.
 2.  **Cluster Niche (Cluster 1 - 20):** Puluhan kelompok kecil dengan perilaku spesifik yang sebelumnya dianggap *noise*.
 3.  **Outlier/Noise (Cluster -1):** Kelompok pelanggan dengan perilaku ekstrem (Sultan/Unik) yang memerlukan pendekatan khusus.
@@ -42,7 +44,7 @@ Dengan parameter yang dioptimalkan (`eps=0.6`, `min_samples=5`), model berhasil 
 ## 🚀 How to Run
 1.  Clone repository ini:
     ```bash
-    git clone [https://github.com/username-anda/Customer-Segmentation-DBSCAN.git](https://github.com/username-anda/Customer-Segmentation-DBSCAN.git)
+    git clone [https://github.com/fabiobanyu/TUGAS-DATA-MINING-Customer-Personality-Analysis-Segmentation-Using-DBSCAN-Clustering.git](https://github.com/fabiobanyu/TUGAS-DATA-MINING-Customer-Personality-Analysis-Segmentation-Using-DBSCAN-Clustering.git)
     ```
 2.  Install library yang dibutuhkan:
     ```bash
@@ -52,7 +54,7 @@ Dengan parameter yang dioptimalkan (`eps=0.6`, `min_samples=5`), model berhasil 
 
 ## 👤 Author
 **Fabio Banyu Cyto**
-* Mahasiswa Sains Data ITERA 2023 (Kelas RC)
+* Mahasiswa Data Mining (Kelas RC)
 * NIM: 123450104
 
 ---
