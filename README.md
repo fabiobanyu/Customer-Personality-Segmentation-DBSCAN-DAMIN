@@ -44,18 +44,17 @@ Dengan parameter yang dioptimalkan (`eps=0.6`, `min_samples=5`), model berhasil 
 ## 🚀 How to Run
 1.  Clone repository ini:
     ```bash
-    git clone [https://github.com/fabiobanyu/TUGAS-DATA-MINING-Customer-Personality-Analysis-Segmentation-Using-DBSCAN-Clustering.git](https://github.com/fabiobanyu/TUGAS-DATA-MINING-Customer-Personality-Analysis-Segmentation-Using-DBSCAN-Clustering.git)
+    git clone https://github.com/fabiobanyu/Customer-Personality-Segmentation-DBSCAN-DAMIN.git
     ```
 2.  Install library yang dibutuhkan:
     ```bash
     pip install pandas numpy matplotlib seaborn scikit-learn plotly
     ```
-3.  Jalankan notebook `Tugas_14_Damin.ipynb` atau buka langsung di **Google Colab**.
+3.  Jalankan notebook `Customer_Segmentation_DBSCAN.ipynb` atau buka langsung di **Google Colab**.
 
 ## 👤 Author
 **Fabio Banyu Cyto**
 * Mahasiswa Data Mining (Kelas RC)
-* NIM: 123450104
 
 ---
 *Project ini diajukan untuk memenuhi Tugas Pertemuan 14 Mata Kuliah Data Mining.*
